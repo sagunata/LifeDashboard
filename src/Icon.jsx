@@ -1,0 +1,35 @@
+const paths = {
+  grid: 'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+  list: 'm3 6 1.6 1.6L7 5 M10 6h11 M3 12l1.6 1.6L7 11 M10 12h11 M3 18l1.6 1.6L7 17 M10 18h11',
+  leaf: 'M20.5 3.5c-6 0-11 0-14.5 4-3.5 4-.8 10.2 4.3 10.3C16.9 18 20.4 12 20.5 3.5z M3 21l11-12',
+  target: 'M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l8-8 M16 4h4v4',
+  wallet: 'M20 7H5a2 2 0 0 1 0-4h13v4 M3 5v14a2 2 0 0 0 2 2h15V7 M20 11h-5a2 2 0 0 0 0 4h5',
+  timer: 'M9 2h6 M12 2v3 M18.5 6.5 20 5 M20 13a8 8 0 1 1-16 0 8 8 0 0 1 16 0z M12 9v4l2 1',
+  clock: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M12 7v5l3 2',
+  chart: 'M3 3v17h18 M7 16v-4 M12 16V7 M17 16v-6',
+  plus:'M12 5v14 M5 12h14',close:'M6 6l12 12 M18 6 6 18',check:'m4.5 12 5 5L20 6.5',
+  circleCheck:'M21 12a9 9 0 1 1-9-9 M8 11.5l3.5 3.5L21 5',
+  calendar:'M5 5h14a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 19 21H5a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 5 5z M7.5 3v4 M16.5 3v4 M4 10h16',
+  edit:'m4 16 11.5-11.5a2.3 2.3 0 0 1 3.3 3.3L7.3 19.3 3 21z M13.5 6.5l3.3 3.3',
+  trash:'M3 6h18 M9 6V3h6v3 M6 6l1 15h10l1-15 M10 10v7 M14 10v7',
+  book:'M3 4c3-1 6-.5 9 1.5C15 3.5 18 3 21 4v14c-3-1-6-.5-9 1.5C9 17.5 6 17 3 18z M12 6v13',
+  water:'M12 2C10 6 5.5 10.6 5.5 15a6.5 6.5 0 0 0 13 0C18.5 10.6 14 6 12 2z M9 15.5q.3 2 2 2.3',
+  walk:'M15 4a1.7 1.7 0 1 1-3.4 0 1.7 1.7 0 0 1 3.4 0z M6 12l4-4 3-.5 2 4 4 1 M11.5 10l-1 5 4 3 1 4 M10.5 15l-3 6',
+  heart:'M12 20 4.5 13C-.5 7 7 1 12 7c5-6 12.5 0 7.5 6z',
+  up:'M5 17 17 5 M7 5h10v10',down:'M5 7l12 12 M7 19h10V9',
+  chevronLeft:'m14.5 5-7 7 7 7',chevronRight:'m9 5 7 7-7 7',chevronDown:'m6 9 6 6 6-6',
+  filter:'M3 5h18l-7 8v6l-4 2v-8z',bank:'m3 8 9-5 9 5z M5 11v7m5-7v7m4-7v7m5-7v7 M3 21h18',
+  cart:'M2 4h2l3 12h12l2-9H5 M9 20h.1m8 0h.1',
+  briefcase:'M3 7h18v13H3z M8 7V4h8v3 M3 12q9 5 18 0 M11 13h2',
+  repeat:'M3.5 11a7.5 7.5 0 0 1 13-5L20 9 M20 4v5h-5 M20.5 13a7.5 7.5 0 0 1-13 5L4 15 M4 20v-5h5',
+  play:'m7 4 13 8-13 8z',pause:'M8 5v14 M16 5v14',reset:'M4 5v6h6 M4.5 11a8 8 0 1 1 1 6',
+  focus:'M3 9V4h5 M16 4h5v5 M21 15v5h-5 M8 20H3v-5 M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
+  menu:'M3 6h18 M3 12h18 M3 18h18',settings:'M4 7h6m4 0h6 M4 17h10m4 0h2 M14 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0z M18 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0z',
+  sun:'M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.5 1.5 M17.5 17.5 19 19 M19 5l-1.5 1.5 M6.5 17.5 5 19',
+  layers:'m3 8 9-5 9 5-9 5z M4 12l8 4.5 8-4.5 M4 16l8 4.5 8-4.5',home:'m3 11 9-8 9 8 M5 10v11h14V10',
+  shield:'m12 2 8 4v6c0 5-3.7 8-8 10-4.3-2-8-5-8-10V6z M8.5 12l2.4 2.4 4.6-5',
+};
+
+export function Icon({ name, size = 20, ...props }) {
+  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}><path d={paths[name]} /></svg>;
+}
