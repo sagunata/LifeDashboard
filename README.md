@@ -2,7 +2,7 @@
 
 LifeDashboard, günlük görevlerini, alışkanlıklarını, hedeflerini ve bütçeni aynı yerden yönetebileceğin Türkçe bir React uygulamasıdır. Ana panel bugünkü işleri ve odak süresini gösterir. Haftalık ve aylık istatistiklerle bu kayıtların zaman içindeki değişimini inceleyebilirsin.
 
-[Uygulamayı aç](https://sagunata-lifedashboard.cloudy-tune-2887.chatgpt.site)
+[Uygulamayı aç](https://lifedashboard-phi.vercel.app)
 
 ![LifeDashboard genel bakış ekranı](docs/genel-bakis.png)
 
